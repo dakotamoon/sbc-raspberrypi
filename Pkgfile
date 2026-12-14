@@ -9,9 +9,9 @@ vars:
   raspberrypi_firmware_sha512: 667da41098bcf822e59cd5752e0c93d08f43df43bc8c239a3f3b0b2efb965540150f9d1f28153d2729fe46952bc722bbdefd8f178eb7c440f71764710d802a29
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=u-boot/u-boot
-  uboot_version: 2026.10
-  uboot_sha256: f943a88389c8fd70a6b0d061a88267465e143c7ca6ea2b75837ab20f5b60c739
-  uboot_sha512: e38fee5568f14332c37a7ca03d3e69367bcc342ec09421a2b6d971a98d62b7ec522602ecd5df4c9ffb5d900672861259a6c6902294d7fd89f45afc268dc68e10
+  uboot_version: 2027.01-rc4
+  uboot_sha256: 3c06ab8cb17693beac7707c9fa5aee7d2a2d1d2ec2fdb7019baaf14ac57da023
+  uboot_sha512: 409bbd40679301674330efaf0646ce9ea1ae4464127089d489413ef12b3159438d9823a9060970f7bf980a0ad53ace9e414e5bf59f7646d9c8748687ea752472
 
   # renovate: datasource=github-tags depName=raspberrypi/linux
   raspberrypi_kernel_version: stable_20260911
